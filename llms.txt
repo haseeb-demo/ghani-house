@@ -1,0 +1,9 @@
+# /Ghani House/
+
+Canonical Origin: https://haseeb-demo.github.io/ghani-house
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/ghani-house/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/ghani-house/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/ghani-house/robots.txt): Crawler rules and permissions.
